@@ -50,7 +50,7 @@ public class Conta {
         System.out.println("Qual valor deseja transferir?");
         double valor = entrada.nextDouble();
         
-        if(valor < this.saldo){
+        if(valor > this.saldo){
             System.out.println("Saldo insuficiente!!");
             
         }else{
